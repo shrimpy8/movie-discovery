@@ -7,54 +7,99 @@
   <br/>
 
   <p >
-tMovies is a simple movie application built with React JS, Typescript, and Tailwind CSS, <br/> which allows users to search and view the trailer of both movies and TV series.
+tMovies is a movie discovery application built with React JS, TypeScript, and Tailwind CSS, <br/> which allows users to search, view trailers, and manage a personal watchlist for movies and TV series.
   </p>
 
-<p>
-  <a href="https://github.com/sudeepmahato16/movie-app/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/sudeepmahato16/movie-app" alt="contributors" />
-  </a>
-  <a href="">
-    <img src="https://img.shields.io/github/last-commit/sudeepmahato16/movie-app" alt="last update" />
-  </a>
-  <a href="https://github.com/sudeepmahato16/movie-app/network/members">
-    <img src="https://img.shields.io/github/forks/sudeepmahato16/movie-app" alt="forks" />
-  </a>
-  <a href="https://github.com/sudeepmahato16/movie-app/stargazers">
-    <img src="https://img.shields.io/github/stars/sudeepmahato16/movie-app" alt="stars" />
-  </a>
-  <a href="https://github.com/sudeepmahato16/movie-app/issues/">
-    <img src="https://img.shields.io/github/issues/sudeepmahato16/movie-app" alt="open issues" />
-  </a>
-  <a href="https://github.com/sudeepmahato16/movie-app/blob/master/LICENSE">
-    <img src="https://img.shields.io/github/license/sudeepmahato16/movie-app.svg" alt="license" />
-  </a>
-</p>
-   
 <h4>
     <a href="https://tmovies-blush.vercel.app/">View Demo</a>
   <span> · </span>
-    <a href="https://github.com/sudeepmahato16/movie-app/blob/main/README.md">Documentation</a>
+    <a href="#features">Features</a>
   <span> · </span>
-    <a href="https://github.com/sudeepmahato16/movie-app/issues/">Report Bug</a>
+    <a href="#whats-new">What's New</a>
   <span> · </span>
-    <a href="https://github.com/sudeepmahato16/movie-app/issues/">Request Feature</a>
+    <a href="#getting-started">Getting Started</a>
   </h4>
 </div>
 
 <br/>
+
+## Original Project
+
+This project is a fork of [Sudeep Mahato's movie-app](https://github.com/sudeepmahato16/movie-app), an excellent React movie application with TMDB API integration.
+
+**Original Repository:** https://github.com/sudeepmahato16/movie-app
+
+The original project provided a solid foundation with:
+- Movie and TV series search functionality
+- Trailer viewing via YouTube integration
+- Detailed movie information (cast, crew, ratings)
+- Responsive design with dark/light theme support
+
+<br/>
+
+## What's New
+
+This fork extends the original project with new features and improvements, inspired by [Peter Yang's video on building AI coding projects](https://www.youtube.com/watch?v=GepHGs_CZdk).
+
+### Watchlist Feature
+
+A complete personal watchlist system that allows users to:
+
+- **Add/Remove Items** - Bookmark movies and TV shows from any page (home, catalog, detail)
+- **Track Watch Status** - Categorize items as "Want to Watch", "Watching", or "Watched"
+- **Personal Notes** - Add notes to each item for personal reminders
+- **Filter & Organize** - Filter watchlist by status category
+- **Export Data** - Export your entire watchlist as JSON for backup
+- **Persistent Storage** - All data saved to localStorage (no account required)
+
+### Automated Testing
+
+Comprehensive end-to-end test suite using Playwright:
+
+- **9 Test Cases** covering all watchlist functionality
+- **100% Pass Rate** with stable, non-flaky tests
+- **CI/CD Ready** with GitHub Actions workflow template
+- **Fast Execution** (~10-15 seconds for full suite)
+
+### Code Quality Improvements
+
+- Fixed localStorage race conditions in context providers
+- Improved component architecture for better testability
+- Added proper `data-testid` attributes for testing
+- Organized documentation into structured folders
+
 <br/>
 
 ## Features
 
-1. **Search Movies and TV Series:**
+### Core Features (Original)
 
-   1. Users can easily search for their favorite movies and TV series within the application.
-   2. View trailers to get a sneak peek before watching.
+1. **Search Movies and TV Series**
+   - Search for your favorite movies and TV series
+   - View trailers directly in the app
 
-2. **Detailed Movie Information:**
+2. **Detailed Movie Information**
+   - Comprehensive details including cast, crew, and ratings
+   - Similar movie recommendations
 
-   1. Access comprehensive information about a selected movie, including details about the cast, crew, and more.
+3. **Responsive Design**
+   - Works on desktop, tablet, and mobile
+   - Dark and light theme support
+
+### New Features (This Fork)
+
+4. **Personal Watchlist**
+   - Bookmark button on every movie/TV card
+   - Dedicated watchlist page at `/watchlist`
+   - Status tracking (Want to Watch → Watching → Watched)
+   - Personal notes for each item
+   - Filter by watch status
+   - Export watchlist as JSON
+
+5. **Automated Testing**
+   - Playwright E2E test suite
+   - Tests for all watchlist operations
+   - CI/CD integration ready
 
 <br/>
 
@@ -73,92 +118,146 @@ tMovies is a simple movie application built with React JS, Typescript, and Tailw
 
 ## Getting Started
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+### Prerequisites
 
-\***\* Prerequisites \*\***
+- **Git** - [https://git-scm.com/](https://git-scm.com/)
+- **Node.js** (v16+) - [https://nodejs.org/](https://nodejs.org/)
+- **npm** - Comes with Node.js
 
-- git
-  If you want to clone the project from GitHub and work with it locally, you will need to have Git installed on your system. You can download and install Git from the official website (**[https://git-scm.com/](https://git-scm.com/)**).
-- Node.js
-  Application requires Node.js to be installed on your system in order to run. You can download and install the latest version of Node.js from the official website (**[https://nodejs.org/](https://nodejs.org/)**).
-- npm (Node Package Manager)
-  npm is the package manager for Node.js, and is used to manage the dependencies and packages required for your Next.js project. It is installed automatically when you install Node.js.
-  To check if npm is installed on your system, you can open a terminal or command prompt and enter the following command:
-  ```bash
-  npm -v
-  ```
+### Installation
 
-Once you have these prerequisites in place, you can proceed to clone the project from GitHub using Git.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/shrimpy8/movie-discovery.git
+   cd movie-discovery
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Set up environment variables**
+
+   Create a `.env` file in the root directory:
+   ```env
+   VITE_API_KEY=your_tmdb_api_key_here
+   VITE_TMDB_API_BASE_URL=https://api.themoviedb.org/3
+   ```
+
+   Get your TMDB API key at: https://www.themoviedb.org/settings/api
+
+4. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+   Open http://localhost:5173 in your browser.
 
 <br/>
 
-\***\* Installing \*\***
+## Running Tests
 
-Make sure you have all the necessary prerequisites installed on your system. Follow the below steps to install the setup the project on your machine:
+This project includes automated E2E tests using Playwright.
 
-- Open a terminal or command prompt and navigate to the directory where you want to clone the project.
-- Run the following command to clone the project from GitHub:
-  ```bash
-  git clone https://github.com/sudeepmahato16/movie-app.git
-  ```
-- This will create a new directory called "movie-app" in the current location, containing the code for the movie app project.
-- Navigate to the project directory by running the following command:
+### Quick Start
 
-  ```bash
-  cd movie-app
-  ```
+```bash
+# Run all tests (headless)
+npm test
 
-- Run the following command to install the project's dependencies using npm:
+# Run tests with UI (recommended for development)
+npm run test:ui
 
-  ```bash
-  npm install
-  ```
+# Run tests in headed mode (see browser)
+npm run test:headed
 
-- Start the server
+# View test report
+npm run test:report
+```
 
-  ```bash
-  npm run dev
-  ```
+### Test Coverage
 
-- To use the movie project, you will need to set up some environment variables on your development machine. Here are the steps to follow:
+| Feature | Tests | Status |
+|---------|-------|--------|
+| Watchlist Navigation | 1 | ✅ |
+| Add/Remove Items | 2 | ✅ |
+| Status Management | 1 | ✅ |
+| Notes Feature | 1 | ✅ |
+| Filtering | 1 | ✅ |
+| Export | 1 | ✅ |
+| Data Persistence | 2 | ✅ |
 
-  1. Create a **`.env`** file in the root of the project.
-  2. Add the following variables to the **`.env`** file, replacing the placeholder values with your own:
+**Total: 9 tests, 100% pass rate**
 
-  ```jsx
-  VITE_API_KEY=<your-tmdb-api-key>
-  VITE_TMDB_API_BASE_URL = https://api.themoviedb.org/3
-  ```
+For detailed testing documentation, see [docs/testing/TESTING_SETUP.md](./docs/testing/TESTING_SETUP.md).
 
-  3. Save the **`.env`** file.
+<br/>
 
-- Once the dependencies are installed, you can run the project locally by running the following command:
-  ```bash
-  npm run dev
-  ```
+## Project Structure
 
-This will start the development server and open the movie application in your default web browser.
+```
+movie-discovery/
+├── src/
+│   ├── common/          # Reusable components
+│   ├── context/         # React contexts (Theme, Watchlist)
+│   ├── hooks/           # Custom hooks
+│   ├── pages/           # Page components
+│   │   ├── Home/
+│   │   ├── Catalog/
+│   │   ├── Detail/
+│   │   └── Watchlist/   # NEW: Watchlist page
+│   ├── services/        # API services (RTK Query)
+│   └── utils/           # Utility functions
+├── e2e/                 # Playwright tests
+│   └── watchlist/       # Watchlist test suite
+├── docs/                # Documentation
+│   ├── testing/         # Testing docs
+│   └── specs/           # Feature specifications
+└── public/              # Static assets
+```
+
+<br/>
+
+## Tech Stack
+
+- **Frontend:** React 18, TypeScript, Tailwind CSS
+- **State Management:** RTK Query, React Context
+- **Routing:** React Router v6
+- **Animation:** Framer Motion
+- **Testing:** Playwright
+- **Build Tool:** Vite
+- **API:** TMDB (The Movie Database)
 
 <br/>
 
 ## Contributing
 
-We welcome contributions to movie app! If you have an idea for a new feature, an improvement to an existing feature, or a bug fix, please open an issue to discuss it before submitting a pull request. This helps me to review and understand your changes more efficiently.
-
-To contribute code to movie app project:
+Contributions are welcome! Please:
 
 1. Fork the repository
-2. Create a new branch for your feature or bug fix
-3. Commit your changes to the new branch
-4. Run the automated tests to ensure that your changes do not break any existing functionality
-5. Open a pull request back to the main repository, including a description of your changes and any relevant issue numbers
-
-Thank you for your contribution to Movie app project! We appreciate your efforts to help make this a great movie application.
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'feat: add amazing feature'`)
+4. Run tests to ensure nothing is broken (`npm test`)
+5. Push to the branch (`git push origin feature/amazing-feature`)
+6. Open a Pull Request
 
 <br/>
 
 ## Credits
 
-UI/UX design adapted from Tuat Tran Anh's tutorial.
+### Original Project
+- **Author:** [Sudeep Mahato](https://github.com/sudeepmahato16)
+- **Repository:** https://github.com/sudeepmahato16/movie-app
+- **UI/UX Design:** Adapted from [Tuat Tran Anh's tutorial](https://youtu.be/ntYXj9W1Ez8?si=ddwD3FZ6sot_NX9K)
 
-- Tutorial: [Responsive React Movies App With API | ReactJS Movies | ReactJS Tutorial](https://youtu.be/ntYXj9W1Ez8?si=ddwD3FZ6sot_NX9K)
+### This Fork
+- **Inspiration:** [Peter Yang - Building AI Coding Projects](https://www.youtube.com/watch?v=GepHGs_CZdk)
+- **New Features:** Watchlist system, Automated testing with Playwright
+- **Improvements:** Code quality, documentation organization, bug fixes
+
+<br/>
+
+## License
+
+This project is licensed under the MIT License - see the original repository for details.

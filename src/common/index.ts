@@ -10,6 +10,8 @@ import { SkelatonLoader, Loader } from "./Loader";
 import Error from "./Error";
 import ThemeMenu from "./ThemeMenu";
 import Section from "./Section";
+import BookmarkButton from "./BookmarkButton";
+import WatchlistBadge from "./WatchlistBadge";
 
 export {
   Footer,
@@ -25,4 +27,6 @@ export {
   Error,
   ThemeMenu,
   Section,
+  BookmarkButton,
+  WatchlistBadge,
 };
